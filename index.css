@@ -28,8 +28,8 @@ main {
       background: #fffffc;
       border-top-left-radius: 8px;
       border-bottom-left-radius: 8px;
-      border-width: 1px, 0px, 1px, 1px;
-      border: solid #bbd0ff;
+      border: 1px solid #bbd0ff;
+      border-right-width: 0;
       padding: 50px;
 
       display: flex;
@@ -131,9 +131,12 @@ main {
       flex-direction: column-reverse;
       .left {
         width: 100%;
+        border-right-width: 1px;
+        border-top-width: 0;
         border-bottom-right-radius: 8px;
         border-bottom-left-radius: 8px;
         border-top-left-radius: 0px;
+
       }
 
       img {
